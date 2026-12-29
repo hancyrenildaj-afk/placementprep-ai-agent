@@ -1,0 +1,8 @@
+B.Tech Artificial Intelligence & Machine Learning student (2027).
+Skills: Python, PyTorch, Flask, MongoDB, Docker, REST APIs, Git.
+Projects:
+- Malaria detection: full-stack web app classifying blood-cell images with a
+  PyTorch model, Flask prediction API, Docker deployment on Render/Netlify.
+- AI buoy: monitors algae growth and harmful gas leaks in water and predicts
+  risks from sensor data.
+- Blood donation and pet adoption management systems using Flask and MongoDB.

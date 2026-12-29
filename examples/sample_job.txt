@@ -1,0 +1,4 @@
+AI Software Engineering Intern.
+You will build LLM-powered features using Python, prompt engineering and
+LLM APIs, integrate tools and REST APIs, and ship a small React frontend.
+Experience with Docker, Git, testing, and evaluating LLM outputs is a plus.
